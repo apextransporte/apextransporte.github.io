@@ -1,6 +1,6 @@
 {
   "member_count": 57,
-  "visitor_count": 24,
+  "visitor_count": 26,
   "members": [
     {
       "id": "1330925591024894018",
@@ -590,6 +590,15 @@
       "joined": "2026-08-28T14:36:40.783000+00:00"
     },
     {
+      "id": "1000046575403417691",
+      "name": "Clément",
+      "username": "clem_94029",
+      "global_name": "Clément",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1000046575403417691/8d9828488282835aca5d97268577a147.png?size=128",
+      "joined": "2026-11-29T09:05:20.634000+00:00"
+    },
+    {
       "id": "1411468527793209365",
       "name": "COBRA",
       "username": "co_bra1",
@@ -732,6 +741,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1427022566060593162/0ef88e2267b3aca1dd4988666a9e440f.png?size=128",
       "joined": "2026-11-05T10:22:00.032000+00:00"
+    },
+    {
+      "id": "1551897181819240450",
+      "name": "𝒁𝑶𝑽_𝐒𝐒𝐎777🏹⚡⚡",
+      "username": "zov_sso777_05675",
+      "global_name": "𝒁𝑶𝑽_𝐒𝐒𝐎777🏹⚡⚡",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1551897181819240450/0a77b5807645fb22bc9d0813e204b40d.png?size=128",
+      "joined": "2026-11-29T10:13:11.408000+00:00"
     }
   ]
 }
