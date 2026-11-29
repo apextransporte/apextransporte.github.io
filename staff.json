@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 14,
  "leadership": [
   {
    "name": "Apex_ReX🇹🇷",
@@ -40,6 +40,11 @@
    "tags": []
   },
   {
+   "name": "Apex | Robert Amon",
+   "main": "Support team",
+   "tags": []
+  },
+  {
    "name": "Apex | The-T",
    "main": "Support team",
    "tags": [
@@ -77,5 +82,5 @@
    "tags": []
   }
  ],
- "updated": "2026-11-25T08:06:25+00:00"
+ "updated": "2026-11-29T17:28:40+00:00"
 }
