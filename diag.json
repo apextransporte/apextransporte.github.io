@@ -1,11 +1,18 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-11-29T21:06:04.227000+00:00",
- "newest_saved_job": "2026-11-29T21:06:04.227000+00:00",
+ "newest_message": "2026-11-29T21:16:47.472000+00:00",
+ "newest_saved_job": "2026-11-29T21:16:47.472000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-11-29T21:16:47.472000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261129_202229_Truckers_of_Europe_3.jpg",
+   "w": 1600,
+   "h": 720
+  },
   {
    "posted": "2026-11-29T21:06:04.227000+00:00",
    "status": "saved",
@@ -54,13 +61,6 @@
    "file": "Screenshot_20261129_172427_Truckers_of_Europe_3.jpg",
    "w": 1600,
    "h": 720
-  },
-  {
-   "posted": "2026-11-29T19:03:42.115000+00:00",
-   "status": "saved",
-   "file": "IMG_5232.png",
-   "w": 2622,
-   "h": 1206
   }
  ]
 }
