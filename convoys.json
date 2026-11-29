@@ -1,3 +1,18 @@
 {
-  "convoys": []
+  "convoys": [
+    {
+      "title": "APEX VTC | Zurich to Lech 🚛",
+      "start": 1795980600,
+      "route": "Zurich 🇨🇭 → Lech 🇦🇹",
+      "truck": "Stream ST",
+      "trailer": "Closed Boxed",
+      "room": "mrxdking",
+      "notes": "Long-distance cross-border convoy. Follow the convoy leader, maintain one-lane formation, keep a safe distance and do not overtake. Enjoy the journey and have fun! 🚛🔥",
+      "host": "Apex | mrx",
+      "slots": 20,
+      "drivers": [
+        "Apex | mrx"
+      ]
+    }
+  ]
 }
