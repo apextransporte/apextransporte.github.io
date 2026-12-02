@@ -1,21 +1,3 @@
 {
-  "convoys": [
-    {
-      "title": "APEX VTC | Milano to Tübingen 🚛",
-      "start": 1796238000,
-      "route": "Milano 🇮🇹 → Tübingen 🇩🇪",
-      "truck": "Scania R 1995",
-      "trailer": "Tipper",
-      "room": "mrxdking",
-      "notes": "One-way APEX VTC convoy. Follow the convoy leader, maintain one-lane formation, keep a safe distance and do not overtake. Enjoy the journey! 🚛🔥",
-      "host": "Apex | mrx",
-      "slots": 20,
-      "drivers": [
-        "Apex | mrx",
-        "Apex | Robert Amon",
-        "Apex | Abass King",
-        "APEX | Niel ™"
-      ]
-    }
-  ]
+  "convoys": []
 }
