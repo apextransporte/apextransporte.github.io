@@ -1,6 +1,6 @@
 {
-  "member_count": 57,
-  "visitor_count": 31,
+  "member_count": 58,
+  "visitor_count": 32,
   "members": [
     {
       "id": "1330925591024894018",
@@ -127,6 +127,15 @@
       "nick": "Apex | Abass King",
       "avatar": "https://cdn.discordapp.com/avatars/1455583903380406436/9fda4ca4d9890a14fc1c7ea2e41d82af.png?size=128",
       "joined": "2026-11-25T15:38:03.214000+00:00"
+    },
+    {
+      "id": "1222236804556521495",
+      "name": "Apex | Abaynath Paisley",
+      "username": "aperw3",
+      "global_name": "Abaynath Paisley",
+      "nick": "Apex | Abaynath Paisley",
+      "avatar": "https://cdn.discordapp.com/avatars/1222236804556521495/b78acfa8c1fab66b0a521486c9f4a0a3.png?size=128",
+      "joined": "2026-11-30T16:27:29.157000+00:00"
     },
     {
       "id": "1483271284136742954",
@@ -527,15 +536,6 @@
       "joined": "2026-10-11T08:32:44.849000+00:00"
     },
     {
-      "id": "1222236804556521495",
-      "name": "Abaynath Paisley",
-      "username": "aperw3",
-      "global_name": "Abaynath Paisley",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1222236804556521495/b78acfa8c1fab66b0a521486c9f4a0a3.png?size=128",
-      "joined": "2026-11-30T16:27:29.157000+00:00"
-    },
-    {
       "id": "1558714943916740734",
       "name": "Alfredo",
       "username": "alfredo11_11",
@@ -653,15 +653,6 @@
       "joined": "2026-01-05T02:06:00.348000+00:00"
     },
     {
-      "id": "1558855299194949656",
-      "name": "Ella",
-      "username": "your_fav_ella",
-      "global_name": "Ella",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1558855299194949656/ff1dae96d615899cec0cd527e4c1705a.png?size=128",
-      "joined": "2026-12-01T12:28:52.286000+00:00"
-    },
-    {
       "id": "1574628818558390282",
       "name": "Emmanuel 1212",
       "username": "emmanuel121201710",
@@ -696,6 +687,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1563249098700886120/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
       "joined": "2026-11-15T17:01:38.125000+00:00"
+    },
+    {
+      "id": "1511362617153949767",
+      "name": "Kex the Gamer",
+      "username": "kexthegamer",
+      "global_name": "Kex the Gamer",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1511362617153949767/a05c26373ea7cb005c150fb97225a922.png?size=128",
+      "joined": "2026-12-02T19:05:02.916000+00:00"
     },
     {
       "id": "1385164818645913621",
@@ -752,6 +752,15 @@
       "joined": "2026-10-24T13:53:37.995000+00:00"
     },
     {
+      "id": "1457790100816789666",
+      "name": "Sánchez",
+      "username": "sanchez06175",
+      "global_name": "Sánchez",
+      "nick": null,
+      "avatar": null,
+      "joined": "2026-12-03T01:57:45.550000+00:00"
+    },
+    {
       "id": "923463582522437643",
       "name": "Vincent.V",
       "username": "vincent.v9",
@@ -768,6 +777,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1545349793763823679/8569adcbd36c70a7578c017bf5604ea5.png?size=128",
       "joined": "2026-09-09T12:58:03.486000+00:00"
+    },
+    {
+      "id": "1348487854308851743",
+      "name": "★彡[👑 𝐁𝐞𝐧_𝐌𝐜𝐥𝐞𝐚𝐧 👑]彡★",
+      "username": "you_will_regret",
+      "global_name": "★彡[👑 𝐁𝐞𝐧_𝐌𝐜𝐥𝐞𝐚𝐧 👑]彡★",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1348487854308851743/2bc23fb49d1c1eb27eb3180aec2a2249.png?size=128",
+      "joined": "2026-12-03T12:50:07.495000+00:00"
     },
     {
       "id": "160195519463948289",
