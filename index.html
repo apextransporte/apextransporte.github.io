@@ -821,5 +821,51 @@ dl.notes dd{margin:0;font-weight:600;text-align:right}
   }
 })();
 </script>
+<script>
+/* Live numbers: reads data.json and fills the Our numbers block. If the file fails to load, the printed numbers stay. */
+(function () {
+  function setStat(name, text) {
+    var b = document.querySelector('[data-stat="' + name + '"] b');
+    if (b && text) b.textContent = text;
+  }
+  function setLabel(name, text) {
+    var s = document.querySelector('[data-stat="' + name + '"] small');
+    if (s && text) s.textContent = text;
+  }
+  function whole(v) {
+    var n = parseInt(String(v).replace(/[^0-9]/g, ""), 10);
+    return isNaN(n) ? "" : n.toLocaleString("en-US");
+  }
+  var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var full = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function showToday() {
+    var n = new Date();
+    setStat("latestJob", n.getDate() + " " + months[n.getMonth()] + " " + n.getFullYear());
+    setLabel("latestJob", "Today");
+  }
+  async function loadStats() {
+    showToday();
+    try {
+      var res = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
+      if (!res.ok) return;
+      var d = await res.json();
+      setStat("activeDrivers", whole(d.drivers));
+      setStat("netWorth", d.networth);
+      setStat("totalDistanceKm", d.distance);
+      var h = /(\d[\d,]*)\s*h/.exec(String(d.hours || ""));
+      if (h) setStat("drivingTimeMinutes", whole(h[1]) + " h");
+      setStat("totalRuns", whole(d.runs));
+      var t = new Date(d.latest_date);
+      if (!isNaN(t.getTime())) {
+        var hh = String(t.getUTCHours()).padStart(2, "0"), mm = String(t.getUTCMinutes()).padStart(2, "0");
+        var src = document.getElementById("statSrc");
+        if (src) src.textContent = "Source: Apex job logs, updated " + t.getUTCDate() + " " + full[t.getUTCMonth()] + " " + t.getUTCFullYear() + " at " + hh + ":" + mm + " UTC.";
+      }
+    } catch (e) { /* keep the printed numbers */ }
+  }
+  loadStats();
+  setInterval(loadStats, 5 * 60 * 1000);
+})();
+</script>
 </body>
 </html>
