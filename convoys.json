@@ -1,3 +1,18 @@
 {
-  "convoys": []
+  "convoys": [
+    {
+      "title": "APEX VTC | Saturday Community Convoy 🚛",
+      "start": 1796497200,
+      "route": "To be decided based on the majority of players in the room 🌍",
+      "truck": "Mereiles Antares (High Cab)",
+      "trailer": "Curtain Side 2",
+      "room": "To be announced",
+      "notes": "We will join an existing multiplayer room and check which destinations most players in that room are heading to. APEX VTC will follow the majority's destination. Please remain flexible, as both the route and destination will be decided after joining the room. Room details will be announced 10 minutes before departure (8:50 PM CAT). Follow the convoy leader, maintain one-lane formation, keep a safe distance and do not overtake. Let's attract more drivers, meet new players and enjoy the journey together! 🚛🔥",
+      "host": "Apex | mrx",
+      "slots": 20,
+      "drivers": [
+        "Apex | mrx"
+      ]
+    }
+  ]
 }
