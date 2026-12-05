@@ -1,6 +1,6 @@
 {
-  "member_count": 58,
-  "visitor_count": 31,
+  "member_count": 57,
+  "visitor_count": 32,
   "members": [
     {
       "id": "1330925591024894018",
@@ -136,15 +136,6 @@
       "nick": "Apex | Abaynath Paisley",
       "avatar": "https://cdn.discordapp.com/avatars/1222236804556521495/b78acfa8c1fab66b0a521486c9f4a0a3.png?size=128",
       "joined": "2026-11-30T16:27:29.157000+00:00"
-    },
-    {
-      "id": "1483271284136742954",
-      "name": "Apex | Appa",
-      "username": "hurricaneappa",
-      "global_name": "HurricaneAppa",
-      "nick": "Apex | Appa",
-      "avatar": "https://cdn.discordapp.com/avatars/1483271284136742954/ca8336fdbccd7b884aa54ba2c0a0b9ce.png?size=128",
-      "joined": "2026-04-25T13:58:25.772000+00:00"
     },
     {
       "id": "1374147556682104952",
@@ -669,6 +660,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1518425652481495051/0b1d1f3b8cc73c41f076645f8d1c070c.png?size=128",
       "joined": "2026-11-05T20:48:58.332000+00:00"
+    },
+    {
+      "id": "1567593174787170394",
+      "name": "ISAck009",
+      "username": "isack009.",
+      "global_name": "ISAck009",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1567593174787170394/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+      "joined": "2026-12-05T11:46:42.507000+00:00"
     },
     {
       "id": "1563249098700886120",
