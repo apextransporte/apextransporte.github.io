@@ -1,24 +1,3 @@
 {
-  "convoys": [
-    {
-      "title": "APEX VTC | Brick Delivery Convoy 🚛",
-      "start": 1796760000,
-      "route": "Zurich 🇨🇭 → Tübingen 🇩🇪",
-      "truck": "Iveco S-Way (See attached image)",
-      "trailer": "Brick Trailer (See attached image)",
-      "room": "mrxdking",
-      "notes": "Join us for a relaxed one-way delivery! Enjoy the journey, cruise together and have fun with fellow drivers. Follow the convoy leader, maintain one-lane formation, keep a safe distance and do not overtake. No rushing, no pressure – just good vibes and great driving! 🚛🔥",
-      "host": "Apex | mrx",
-      "slots": 20,
-      "drivers": [
-        "Apex | mrx",
-        "Apex | Astroveil☆",
-        "Apex乛Baku★",
-        "Apex | keem",
-        "Apex|Thechallenger",
-        "Apex | Abass King",
-        "Apex | Origins"
-      ]
-    }
-  ]
+  "convoys": []
 }
