@@ -1,6 +1,6 @@
 {
-  "member_count": 57,
-  "visitor_count": 32,
+  "member_count": 58,
+  "visitor_count": 31,
   "members": [
     {
       "id": "1330925591024894018",
@@ -318,10 +318,19 @@
       "joined": "2026-03-23T06:57:36.239000+00:00"
     },
     {
+      "id": "1532393168782229554",
+      "name": "Apex | Origins",
+      "username": "korigins",
+      "global_name": "Origins",
+      "nick": "Apex | Origins",
+      "avatar": "https://cdn.discordapp.com/avatars/1532393168782229554/3866e97af4a874a7e262ae297893e391.png?size=128",
+      "joined": "2026-12-08T18:51:26.462000+00:00"
+    },
+    {
       "id": "1364401089775927298",
       "name": "Apex | Razael",
       "username": "razaelmahasaputra",
-      "global_name": "Razael",
+      "global_name": "Mr. L",
       "nick": "Apex | Razael",
       "avatar": "https://cdn.discordapp.com/avatars/1364401089775927298/f28ab7f488dbc8fc95fc8da7fc634ed4.png?size=128",
       "joined": "2026-05-16T10:27:43.518000+00:00"
@@ -689,21 +698,12 @@
       "joined": "2026-11-15T17:01:38.125000+00:00"
     },
     {
-      "id": "1511362617153949767",
-      "name": "Kex the Gamer",
-      "username": "kexthegamer",
-      "global_name": "Kex the Gamer",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1511362617153949767/a05c26373ea7cb005c150fb97225a922.png?size=128",
-      "joined": "2026-12-02T19:05:02.916000+00:00"
-    },
-    {
       "id": "1385164818645913621",
       "name": "MARLIN",
       "username": "the_only_balance",
       "global_name": "MARLIN",
       "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1385164818645913621/e4e746cd1d46e2bf7123b7b2f00a8c40.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1385164818645913621/8a9ec5282a387cc9bb72a49e593fcff2.png?size=128",
       "joined": "2026-11-20T13:51:08.105000+00:00"
     },
     {
