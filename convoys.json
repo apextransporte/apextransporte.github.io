@@ -2,7 +2,7 @@
   "convoys": [
     {
       "title": "APEX VTC | Fun Day Convoy 🚛🔥",
-      "start": 1796842800,
+      "start": 1796844600,
       "route": "Munich 🇩🇪 → Quarry → Tübingen 🇩🇪",
       "truck": "Any truck of your choice",
       "trailer": "Brick Trailer",
@@ -11,8 +11,7 @@
       "host": "Apex | mrx",
       "slots": 20,
       "drivers": [
-        "Apex | mrx",
-        "Apex | keem"
+        "Apex | mrx"
       ]
     }
   ]
