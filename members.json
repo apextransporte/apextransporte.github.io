@@ -1,6 +1,6 @@
 {
-  "member_count": 56,
-  "visitor_count": 30,
+  "member_count": 57,
+  "visitor_count": 31,
   "members": [
     {
       "id": "1330925591024894018",
@@ -296,7 +296,7 @@
       "username": "niel06330",
       "global_name": "Niel™",
       "nick": "APEX | Niel ™",
-      "avatar": "https://cdn.discordapp.com/avatars/1348229947155808309/63edbf557efa3f165e6ec536aadec76e.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1348229947155808309/c5719718293b64bc1123a8e18798d3e5.png?size=128",
       "joined": "2026-04-20T18:21:37.829000+00:00"
     },
     {
@@ -334,6 +334,15 @@
       "nick": "APEX | Rønin",
       "avatar": "https://cdn.discordapp.com/avatars/890849381950038088/689e01390ff98a8753b3033fb5bb54b3.png?size=128",
       "joined": "2026-04-22T13:10:26.413000+00:00"
+    },
+    {
+      "id": "1315405435636944979",
+      "name": "Apex | SHAFYEE007",
+      "username": "shafyee007",
+      "global_name": "SHAFYEE007",
+      "nick": "Apex | SHAFYEE007",
+      "avatar": "https://cdn.discordapp.com/avatars/1315405435636944979/c6c9080aea96a0220fee7dd2782f5375.png?size=128",
+      "joined": "2026-12-13T10:34:11.137000+00:00"
     },
     {
       "id": "1389924692722454608",
@@ -568,8 +577,17 @@
       "username": "yadhukrishna97",
       "global_name": "BT Yadhu",
       "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1487867888034517125/fd8b7eb5a8283c56087d5b1bbe36fc7c.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1487867888034517125/86fb088aea37f6f4b5f1304232bd7799.png?size=128",
       "joined": "2026-08-28T14:36:40.783000+00:00"
+    },
+    {
+      "id": "1570316945998217276",
+      "name": "C J",
+      "username": "cj030553",
+      "global_name": "C J",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1570316945998217276/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
+      "joined": "2026-12-13T13:05:24.110000+00:00"
     },
     {
       "id": "1000046575403417691",
