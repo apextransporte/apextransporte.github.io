@@ -1,11 +1,25 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-13T18:40:43.507000+00:00",
- "newest_saved_job": "2026-12-13T18:40:43.507000+00:00",
+ "newest_message": "2026-12-13T18:55:32.699000+00:00",
+ "newest_saved_job": "2026-12-13T18:55:32.699000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 19,
  "newest_images": [
+  {
+   "posted": "2026-12-13T18:55:32.699000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261213-104416.jpg",
+   "w": 2436,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-13T18:55:14.191000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261212-115514.jpg",
+   "w": 2436,
+   "h": 1080
+  },
   {
    "posted": "2026-12-13T18:40:43.507000+00:00",
    "status": "saved",
@@ -45,20 +59,6 @@
    "posted": "2026-12-13T15:21:09.270000+00:00",
    "status": "saved",
    "file": "Screenshot_20261213_162333_Truckers_of_Europe_3.jpg",
-   "w": 2408,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-13T15:21:06.813000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261213_154152_Truckers_of_Europe_3.jpg",
-   "w": 2408,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-13T11:31:45.361000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261213_125117_Truckers_of_Europe_3.jpg",
    "w": 2408,
    "h": 1080
   }
