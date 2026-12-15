@@ -1,11 +1,18 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-15T04:58:46.948000+00:00",
- "newest_saved_job": "2026-12-15T04:58:46.948000+00:00",
+ "newest_message": "2026-12-15T07:32:17.560000+00:00",
+ "newest_saved_job": "2026-12-15T07:32:17.560000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 19,
  "newest_images": [
+  {
+   "posted": "2026-12-15T07:32:17.560000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261215_133045_com.WandaSoftware.TruckersofEurope3.jpg",
+   "w": 2400,
+   "h": 1080
+  },
   {
    "posted": "2026-12-15T04:58:46.948000+00:00",
    "status": "saved",
@@ -54,13 +61,6 @@
    "file": "Screenshot_20261214_171159_Truckers_of_Europe_3.jpg",
    "w": 2408,
    "h": 1080
-  },
-  {
-   "posted": "2026-12-14T21:13:17.213000+00:00",
-   "status": "saved",
-   "file": "IMG_5290.png",
-   "w": 2622,
-   "h": 1206
   }
  ]
 }
