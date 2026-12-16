@@ -1,11 +1,46 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-16T18:27:01.751000+00:00",
- "newest_saved_job": "2026-12-16T18:27:01.751000+00:00",
+ "newest_message": "2026-12-16T18:27:21.667000+00:00",
+ "newest_saved_job": "2026-12-16T18:27:21.667000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-16T18:27:21.667000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261216-211157.jpg",
+   "w": 2436,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-16T18:27:17.266000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261215-114400.jpg",
+   "w": 2436,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-16T18:27:12.989000+00:00",
+   "status": "saved",
+   "file": "c21e19683bec51d55bd69f1b29da3ede_0.webp",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "posted": "2026-12-16T18:27:11.648000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261213-232006.jpg",
+   "w": 2436,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-16T18:27:09.103000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261213-212627.jpg",
+   "w": 2436,
+   "h": 1080
+  },
   {
    "posted": "2026-12-16T18:27:01.751000+00:00",
    "status": "saved",
@@ -26,41 +61,6 @@
    "file": "Screenshot_20261207-185352.jpg",
    "w": 2436,
    "h": 1080
-  },
-  {
-   "posted": "2026-12-16T18:26:51.505000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261207-003546.jpg",
-   "w": 2436,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-16T18:26:43.681000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261206-233419.jpg",
-   "w": 2436,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-16T17:40:20.492000+00:00",
-   "status": "saved",
-   "file": "Truckers_of_Europe_3_2026-12-16-19-37-49.jpg",
-   "w": 1600,
-   "h": 720
-  },
-  {
-   "posted": "2026-12-16T17:36:31.979000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261215-223534_Truckers_of_Europe_3.jpg",
-   "w": 1480,
-   "h": 720
-  },
-  {
-   "posted": "2026-12-16T17:36:20.025000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261216-100623_Truckers_of_Europe_3.jpg",
-   "w": 1480,
-   "h": 720
   }
  ]
 }
