@@ -1,6 +1,6 @@
 {
-  "member_count": 57,
-  "visitor_count": 31,
+  "member_count": 58,
+  "visitor_count": 30,
   "members": [
     {
       "id": "1330925591024894018",
@@ -154,6 +154,15 @@
       "nick": "APEX | Blaxthegamer092",
       "avatar": "https://cdn.discordapp.com/avatars/1140583824552628244/9ae90f97e4ba829baa205674ae37632a.png?size=128",
       "joined": "2026-01-21T19:18:46.719000+00:00"
+    },
+    {
+      "id": "1570316945998217276",
+      "name": "Apex | C J",
+      "username": "cj030553",
+      "global_name": "C J",
+      "nick": "Apex | C J",
+      "avatar": "https://cdn.discordapp.com/avatars/1570316945998217276/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
+      "joined": "2026-12-13T13:05:24.110000+00:00"
     },
     {
       "id": "905504801897455686",
@@ -579,15 +588,6 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1487867888034517125/86fb088aea37f6f4b5f1304232bd7799.png?size=128",
       "joined": "2026-08-28T14:36:40.783000+00:00"
-    },
-    {
-      "id": "1570316945998217276",
-      "name": "C J",
-      "username": "cj030553",
-      "global_name": "C J",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1570316945998217276/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
-      "joined": "2026-12-13T13:05:24.110000+00:00"
     },
     {
       "id": "1000046575403417691",
