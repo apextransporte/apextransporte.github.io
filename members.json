@@ -1,6 +1,6 @@
 {
-  "member_count": 58,
-  "visitor_count": 30,
+  "member_count": 57,
+  "visitor_count": 31,
   "members": [
     {
       "id": "1330925591024894018",
@@ -345,15 +345,6 @@
       "joined": "2026-04-22T13:10:26.413000+00:00"
     },
     {
-      "id": "1315405435636944979",
-      "name": "Apex | SHAFYEE007",
-      "username": "shafyee007",
-      "global_name": "SHAFYEE007",
-      "nick": "Apex | SHAFYEE007",
-      "avatar": "https://cdn.discordapp.com/avatars/1315405435636944979/c6c9080aea96a0220fee7dd2782f5375.png?size=128",
-      "joined": "2026-12-13T10:34:11.137000+00:00"
-    },
-    {
       "id": "1389924692722454608",
       "name": "Apex | Shaggy",
       "username": "shaggy013665",
@@ -534,6 +525,15 @@
       "nick": null,
       "avatar": null,
       "joined": "2026-10-11T10:39:02.377000+00:00"
+    },
+    {
+      "id": "1582858740313358672",
+      "name": "Ange Lee boss",
+      "username": "angek8261",
+      "global_name": "Ange Lee boss",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1582858740313358672/b58fc8eb33a62c804104f9e1ec3d0b62.png?size=128",
+      "joined": "2026-12-16T21:02:00.224000+00:00"
     },
     {
       "id": "1308555542569943061",
