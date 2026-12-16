@@ -43,13 +43,14 @@ pytesseract.image_to_string = _timed_ocr
 API = "https://discord.com/api/v10"
 MAX_MESSAGES = 1500   # reads far back so older drivers get their first job found
 MAX_SECONDS = int(os.environ.get("MAX_SECONDS", "170"))   # FIX: the workflow step stops at 5 minutes, so the bot stops itself earlier and saves its progress
-SCHEMA = 5   # raised so every old screenshot is read again with the fixed rules
+SCHEMA = 6   # raised so every old screenshot is read again with the fixed rules
 # FIX: a heavy lowboy job burned 695 l over 366 km (1.9 l per km). The old limit of 1.2 cut it to 69 l.
 FUEL_MAX_PER_KM = 3.0
 MAX_SPEED = 600   # km per hour, the game allows fast average speeds
 MAX_LEVEL = 999   # the game has no level above this, anything higher is a misread
 LEVEL_DROP = 2    # a reading just below the earlier level is kept as the screenshot showed it
 LEVEL_SHIFT = 12  # the last two readings of a driver that agree within this many levels back each other up
+LEVEL_SLANT = 0.3  # how far the italic level digits lean
 LEVEL_JUMP = 40   # a level this far from the driver's other levels is a misread
 MAX_READS = 3     # FIX: a saved job is read again at most this many times, so old jobs never block new ones
 OCR_WORKERS = 4   # FAST: the fields of one screenshot are read side by side
@@ -423,7 +424,9 @@ def read_level_number(gray, box):
     results = []
     for t in (110, 130, 150, 170, 190):   # FIX: more thresholds so the italic level digits are read
         b = ImageOps.invert(c.point(lambda p, t=t: 255 if p > t else 0))
-        b = ImageOps.expand(b, border=30, fill=255)
+        b = ImageOps.expand(b, border=40, fill=255)
+        # FIX: the level digits are slanted, so straighten them or a 1 is read as 7
+        b = b.transform(b.size, Image.AFFINE, (1, -LEVEL_SLANT, LEVEL_SLANT * b.height / 2, 0, 1, 0), fillcolor=255)
         text = pytesseract.image_to_string(b, config="--psm 7 -c tessedit_char_whitelist=0123456789")
         digits = re.sub(r"[^0-9]", "", text)
         if digits:
