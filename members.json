@@ -1,7 +1,16 @@
 {
   "member_count": 57,
-  "visitor_count": 31,
+  "visitor_count": 33,
   "members": [
+    {
+      "id": "883723046320484362",
+      "name": "! Yoshi",
+      "username": "ivan.vll",
+      "global_name": "! Yoshi",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/883723046320484362/cf711250066bf8cbf598d983b7ee3c2e.png?size=128",
+      "joined": "2026-10-11T17:19:15.616000+00:00"
+    },
     {
       "id": "1330925591024894018",
       "name": "! Yusuf",
@@ -10,15 +19,6 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1330925591024894018/4db5c5aabc7066229843d7db67cd7484.png?size=128",
       "joined": "2026-07-28T09:19:05.151000+00:00"
-    },
-    {
-      "id": "883723046320484362",
-      "name": "! Yσѕнι",
-      "username": "ivan.vll",
-      "global_name": "! Yσѕнι",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/883723046320484362/cf711250066bf8cbf598d983b7ee3c2e.png?size=128",
-      "joined": "2026-10-11T17:19:15.616000+00:00"
     },
     {
       "id": "934066640302276688",
@@ -518,6 +518,15 @@
   ],
   "visitors": [
     {
+      "id": "1582989008571596853",
+      "name": "314336",
+      "username": "3143360466",
+      "global_name": "314336",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1582989008571596853/b349552213624e8ee47013b6c088ecd1.png?size=128",
+      "joined": "2026-12-17T05:16:02.170000+00:00"
+    },
+    {
       "id": "1558714943916740734",
       "name": "Alfredo",
       "username": "alfredo11_11",
@@ -689,6 +698,15 @@
       "joined": "2026-11-29T16:58:04.659000+00:00"
     },
     {
+      "id": "1582987470784692359",
+      "name": "llillianevans51.65",
+      "username": "llillianevans51.65",
+      "global_name": null,
+      "nick": null,
+      "avatar": null,
+      "joined": "2026-12-17T05:12:22.814000+00:00"
+    },
+    {
       "id": "1385164818645913621",
       "name": "MARLIN REIN",
       "username": "the_only_balance",
@@ -757,7 +775,7 @@
       "username": "vincent.v9",
       "global_name": "Vincent.V",
       "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/923463582522437643/1ca5e36ccf2d25ba2eb32e699cc62cc6.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/923463582522437643/fa0b642567907db058203db5e5a95a4f.png?size=128",
       "joined": "2026-10-15T09:50:54.142000+00:00"
     },
     {
