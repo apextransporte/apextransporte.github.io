@@ -1,6 +1,6 @@
 {
-  "member_count": 55,
-  "visitor_count": 33,
+  "member_count": 56,
+  "visitor_count": 34,
   "members": [
     {
       "id": "883723046320484362",
@@ -307,6 +307,15 @@
       "nick": "Apex | Night",
       "avatar": "https://cdn.discordapp.com/avatars/1454046493777330270/fdfffc4154dc5687fd1ccc2547c2bd21.png?size=128",
       "joined": "2026-03-23T06:57:36.239000+00:00"
+    },
+    {
+      "id": "1532393168782229554",
+      "name": "Apex | Origins",
+      "username": "korigins",
+      "global_name": "Origins",
+      "nick": "Apex | Origins",
+      "avatar": "https://cdn.discordapp.com/avatars/1532393168782229554/3866e97af4a874a7e262ae297893e391.png?size=128",
+      "joined": "2026-12-17T18:50:22.915000+00:00"
     },
     {
       "id": "1364401089775927298",
@@ -705,6 +714,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1385164818645913621/127adb5452f9b2c870b1c12019bb2ab3.png?size=128",
       "joined": "2026-11-20T13:51:08.105000+00:00"
+    },
+    {
+      "id": "1464657842383360284",
+      "name": "Mikado",
+      "username": "bestqueengg_03284",
+      "global_name": "queen",
+      "nick": "Mikado",
+      "avatar": "https://cdn.discordapp.com/avatars/1464657842383360284/9feacdb7f9e2e956a4c463cf5b4f6611.png?size=128",
+      "joined": "2026-12-17T16:35:54.703000+00:00"
     },
     {
       "id": "1476501361439801394",
