@@ -1,3 +1,18 @@
 {
-  "convoys": []
+  "convoys": [
+    {
+      "title": "APEX VTC | Christmas Convoy 🎄🚛",
+      "start": 1797530400,
+      "route": "Frankfurt → Zurich → Munich → Open Destination",
+      "truck": "Iveco S-Way",
+      "trailer": "Christmas Trailer",
+      "room": "mrxdking",
+      "notes": "Start in Frankfurt, continue to Zurich, then Munich. After Munich, any driver can suggest an available in-game destination and inform the others. Follow the leader, maintain one-lane formation, keep a safe distance and do not overtake.",
+      "host": "Apex | mrx",
+      "slots": 20,
+      "drivers": [
+        "Apex | mrx"
+      ]
+    }
+  ]
 }
