@@ -647,7 +647,7 @@ def parse_job(image_bytes):
         job["damage"] = f_dmg.result()
         job["time_penalty"] = f_tp.result()
         level = f_lvl.result()
-    if level:
+    if level and level[0] >= 1:
         job["level"] = "{} to {}".format(level[0], level[1])
         job["level_now"] = level[0]   # the left number on the bar is the driver level
     sanitize(job)
@@ -1149,6 +1149,8 @@ def fill_fuel(jobs):
 
 def level_candidates(n):
     """Numbers the reader may have turned into n: one stray digit added, or 1 and 7 mixed up."""
+    if n < 1:
+        return set()
     out = set()
     text = str(n)
     for i in range(len(text)):
@@ -1188,6 +1190,9 @@ def fix_levels_once(jobs):
     Repair it when a nearby number fits, or drop it so fill_levels estimates it from the nearest job."""
     by_author = {}
     for j in sorted(jobs, key=lambda x: x.get("ts", "")):
+        if j.get("level_now") is not None and j["level_now"] < 1:
+            j["level"] = ""
+            j.pop("level_now", None)
         if j.get("level_est"):  # estimates are made again on every run
             j.pop("level_est", None)
             j.pop("level_now", None)
