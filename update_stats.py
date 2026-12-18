@@ -102,6 +102,10 @@ def request_retry(method, url, token, tries=4):
                 wait = float(r.headers.get("Retry-After", 5))
             time.sleep(min(wait, 60) + 1)
             continue
+        if r.status_code >= 500 and attempt < tries - 1:   # Discord server error: wait and try again
+            print("Discord server error", r.status_code, "try", attempt + 1, "of", tries)
+            time.sleep(5 * (attempt + 1))
+            continue
         return r
     return None
 
@@ -668,6 +672,9 @@ def fetch_messages(token, channel, is_done=None):
             print("Discord did not answer, using the", len(messages), "messages loaded so far")
             break
         print("Status:", r.status_code)
+        if r.status_code >= 500:
+            print("Discord is down, using the", len(messages), "messages loaded so far")
+            break
         if r.status_code in (401, 403):   # FIX: a clear message when Discord refuses the bot
             print("Discord refused the bot. Check the DISCORD_BOT_TOKEN secret and give the bot "
                   "View Channel and Read Message History in the stats channel.")
