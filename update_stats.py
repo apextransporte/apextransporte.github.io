@@ -104,7 +104,7 @@ def request_retry(method, url, token, tries=4):
             continue
         if r.status_code >= 500 and attempt < tries - 1:   # Discord server error: wait and try again
             print("Discord server error", r.status_code, "try", attempt + 1, "of", tries)
-            time.sleep(5 * (attempt + 1))
+            time.sleep(2 * (attempt + 1))
             continue
         return r
     return None
@@ -1343,8 +1343,10 @@ def post_new_jobs(jobs, plan, messages):
             "image_url": urls.get(j["id"], ""),
             "nonce": hashlib.md5(msg_key.encode()).hexdigest()[:24],   # FIX: Discord drops a second post with the same nonce
         }
+        t0 = time.time()
         try:
             send_joblog(card)
+            print("Card posted in", round(time.time() - t0, 1), "seconds:", j["name"])
         except Exception as error:
             failures += 1
             print("Post failed for", j["id"], ":", error)
