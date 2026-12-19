@@ -1,11 +1,39 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-19T21:29:43.604000+00:00",
- "newest_saved_job": "2026-12-19T21:29:43.604000+00:00",
+ "newest_message": "2026-12-19T21:52:03.894000+00:00",
+ "newest_saved_job": "2026-12-19T21:52:03.894000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-19T21:52:03.894000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_203324_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-19T21:51:57.976000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_200119_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-19T21:51:51.442000+00:00",
+   "status": "saved",
+   "file": "IMG-20261219-WA0006.jpg",
+   "w": 1080,
+   "h": 498
+  },
+  {
+   "posted": "2026-12-19T21:51:45.181000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_111751_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
   {
    "posted": "2026-12-19T21:29:43.604000+00:00",
    "status": "saved",
@@ -31,34 +59,6 @@
    "posted": "2026-12-19T21:29:26.302000+00:00",
    "status": "saved",
    "file": "Screenshot_20261219_205756_Truckers_of_Europe_3.jpg",
-   "w": 2408,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-19T21:29:14.764000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_204142_Truckers_of_Europe_3.jpg",
-   "w": 2408,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-19T21:28:46.588000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_202739_Truckers_of_Europe_3.jpg",
-   "w": 2408,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-19T21:28:43.055000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_201435_Truckers_of_Europe_3.jpg",
-   "w": 2408,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-19T21:28:34.142000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_195757_Truckers_of_Europe_3.jpg",
    "w": 2408,
    "h": 1080
   }
