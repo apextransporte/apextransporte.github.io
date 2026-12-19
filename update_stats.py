@@ -696,6 +696,15 @@ def is_image(att):
     return ctype.startswith("image/") or name.endswith((".png", ".jpg", ".jpeg", ".webp"))
 
 
+def atomic_dump(path, obj, **kwargs):
+    """Writes to a temp file first and swaps it in at the end, so a stopped or overlapping run
+    never leaves a half written file behind."""
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, **kwargs)
+    os.replace(tmp, path)
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -958,8 +967,7 @@ def sync_base_with_rules(jobs, path="net_worth_base.json"):
                     base[existing] = target
                     changed = True
         if changed:
-            with open(path, "w", encoding="utf-8") as f:
-                json.dump({"base_date": base_date, "base": base}, f, ensure_ascii=False)
+            atomic_dump(path, {"base_date": base_date, "base": base})
             print("net_worth_base.json updated with the net worth rules")
     except Exception as error:
         print("Could not sync net_worth_base.json:", repr(error))
@@ -1681,8 +1689,7 @@ def main():
     manual_net_worth = load_json("net_worth_manual.json", {})
     manual_levels = load_json("levels_manual.json", {})
     data["networth"] = full_money(sum(net_worth.values()))
-    with open("net_worth.json", "w", encoding="utf-8") as f:
-        json.dump({k: round(v) for k, v in net_worth.items()}, f, ensure_ascii=False)
+    atomic_dump("net_worth.json", {k: round(v) for k, v in net_worth.items()})
     # Start values (for example Yusuf) and fixed additions (Ana, Norman) are applied after the save above,
     # so net_worth.json stays clean and an addition never counts twice
     apply_start_net_worth(net_worth, jobs)
@@ -1752,6 +1759,13 @@ def main():
         data["networth"] = previous_networth
         data["networth_value"] = old_value
         data["networth_warning"] = "total fell from {:,} to {:,}, old total kept".format(old_value, total_value)
+        blank = [t["name"] for t in table if not re.sub(r"\D", "", t["networth"])]
+        atomic_dump("net_worth_diag.json", {
+            "old_total": old_value, "new_total": total_value,
+            "rows": len(table), "rows_without_value": len(blank), "names_without_value": blank,
+            "net_worth_keys": len(net_worth), "base_file_keys": len(load_base()[1]),
+        }, indent=1)
+        print("Details saved in net_worth_diag.json")
     else:
         data["networth"] = full_money(total_value)
         data["networth_value"] = total_value   # clean number for the website, no text to parse
@@ -1761,8 +1775,7 @@ def main():
         if learn_alias(net_worth, m["name"], m["author"], net_worth_aliases):
             alias_changed = True
     if alias_changed:
-        with open("net_worth_aliases.json", "w", encoding="utf-8") as f:
-            json.dump(net_worth_aliases, f, ensure_ascii=False, indent=1)
+        atomic_dump("net_worth_aliases.json", net_worth_aliases, indent=1)
         print("net_worth_aliases.json updated")
     data["rankings"] = build_rankings(jobs, table)
     data["daily"] = build_daily(jobs)
@@ -1814,8 +1827,7 @@ def main():
 
     with open("jobs.json", "w", encoding="utf-8") as f:
         json.dump(saved_jobs, f, ensure_ascii=False)
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False)
+    atomic_dump("data.json", data)
 
     print("Saved:", data)
 
