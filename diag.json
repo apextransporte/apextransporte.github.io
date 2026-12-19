@@ -1,11 +1,18 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-19T08:54:37.583000+00:00",
- "newest_saved_job": "2026-12-19T08:54:37.583000+00:00",
+ "newest_message": "2026-12-19T09:18:04.284000+00:00",
+ "newest_saved_job": "2026-12-19T09:18:04.284000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-19T09:18:04.284000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_144645_com.WandaSoftware.TruckersofEurope3.jpg",
+   "w": 2800,
+   "h": 1260
+  },
   {
    "posted": "2026-12-19T08:54:37.583000+00:00",
    "status": "saved",
@@ -54,13 +61,6 @@
    "file": "XRecorder_20261219_01.jpg",
    "w": 2220,
    "h": 1080
-  },
-  {
-   "posted": "2026-12-19T07:02:40.718000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_114254_com.WandaSoftware.TruckersofEurope3.jpg",
-   "w": 2800,
-   "h": 1260
   }
  ]
 }
