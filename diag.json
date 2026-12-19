@@ -1,11 +1,39 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-19T21:20:32.898000+00:00",
- "newest_saved_job": "2026-12-19T21:20:32.898000+00:00",
+ "newest_message": "2026-12-19T21:26:30.866000+00:00",
+ "newest_saved_job": "2026-12-19T21:26:30.866000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-19T21:26:30.866000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_211752_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-19T21:26:28.254000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_201051_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-19T21:26:26.207000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_194310_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
+  {
+   "posted": "2026-12-19T21:26:24.597000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261219_192636_Truckers_of_Europe_3.jpg",
+   "w": 2340,
+   "h": 1080
+  },
   {
    "posted": "2026-12-19T21:20:32.898000+00:00",
    "status": "saved",
@@ -33,34 +61,6 @@
    "file": "Screenshot_20261220_010240_com.WandaSoftware.TruckersofEurope3.jpg",
    "w": 2800,
    "h": 1260
-  },
-  {
-   "posted": "2026-12-19T20:33:21.764000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261220_011647_com.WandaSoftware.TruckersofEurope3.jpg",
-   "w": 2800,
-   "h": 1260
-  },
-  {
-   "posted": "2026-12-19T20:33:21.764000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261220_014350_com.WandaSoftware.TruckersofEurope3.jpg",
-   "w": 2800,
-   "h": 1260
-  },
-  {
-   "posted": "2026-12-19T20:33:21.764000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261220_020211_com.WandaSoftware.TruckersofEurope3.jpg",
-   "w": 2800,
-   "h": 1260
-  },
-  {
-   "posted": "2026-12-19T19:52:40.611000+00:00",
-   "status": "saved",
-   "file": "Truckers_of_Europe_3_2026-12-19-22-49-23.jpg",
-   "w": 1600,
-   "h": 720
   }
  ]
 }
