@@ -1,11 +1,39 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-19T03:24:10.471000+00:00",
- "newest_saved_job": "2026-12-19T03:24:10.471000+00:00",
+ "newest_message": "2026-12-19T04:35:43.091000+00:00",
+ "newest_saved_job": "2026-12-19T04:35:43.091000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-19T04:35:43.091000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261218-193810_Truckers_of_Europe_3.jpg",
+   "w": 1480,
+   "h": 720
+  },
+  {
+   "posted": "2026-12-19T04:35:36.355000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261218-200801_Truckers_of_Europe_3.jpg",
+   "w": 1480,
+   "h": 720
+  },
+  {
+   "posted": "2026-12-19T04:35:28.829000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261218-214218_Truckers_of_Europe_3.jpg",
+   "w": 1480,
+   "h": 720
+  },
+  {
+   "posted": "2026-12-19T04:35:23.412000+00:00",
+   "status": "saved",
+   "file": "Screenshot_20261218-222649_Truckers_of_Europe_3.jpg",
+   "w": 1480,
+   "h": 720
+  },
   {
    "posted": "2026-12-19T03:24:10.471000+00:00",
    "status": "saved",
@@ -33,34 +61,6 @@
    "file": "Screenshot_20261219_034924_com.WandaSoftware.TruckersofEurope3.jpg",
    "w": 2800,
    "h": 1260
-  },
-  {
-   "posted": "2026-12-18T22:18:47.114000+00:00",
-   "status": "saved",
-   "file": "rn_image_picker_lib_temp_41005943-2151-443a-9b99-1afa95941a23.jpg",
-   "w": 1600,
-   "h": 720
-  },
-  {
-   "posted": "2026-12-18T20:49:09.058000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_021826_com.WandaSoftware.TruckersofEurope3.jpg",
-   "w": 2800,
-   "h": 1260
-  },
-  {
-   "posted": "2026-12-18T20:34:58.322000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261219_020417_com.WandaSoftware.TruckersofEurope3.jpg",
-   "w": 2800,
-   "h": 1260
-  },
-  {
-   "posted": "2026-12-18T20:32:08.543000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261218_201755_Truckers_of_Europe_3.jpg",
-   "w": 2340,
-   "h": 1080
   }
  ]
 }
