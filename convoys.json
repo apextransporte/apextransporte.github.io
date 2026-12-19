@@ -1,27 +1,3 @@
 {
-  "convoys": [
-    {
-      "title": "APEX VTC | Santa Job Logs Challenge 🎅🚛",
-      "start": 1797703200,
-      "route": "Munich → Nuremberg → Munich → Open Destinations",
-      "truck": "Iveco S-Way",
-      "trailer": "Any",
-      "room": "mrxdking",
-      "notes": "🎅 Santa Job Logs Challenge! Start with Munich to Nuremberg, then Nuremberg back to Munich. Drivers can continue choosing other available in-game destinations. Take a job, detach the trailer and drive to your destination. No convoy formation required. Drive at your best speed but stay safe. Target: At least 10 trips per driver! 🚛🔥",
-      "host": "Apex | mrx",
-      "slots": 20,
-      "drivers": [
-        "Apex | mrx",
-        "Apex | keem",
-        "APEX 𝓜𝓻 •𝓢𝓵𝓲𝓶𝓮 •𝓐 ✪ 🇩🇪",
-        "Apex | Chloe",
-        "Apex乛Baku★",
-        "Apex | C J",
-        "[Apex]亗N1GHTW1NG亗",
-        "Noman",
-        "Apex | Kwame",
-        "Apex | Abass King"
-      ]
-    }
-  ]
+  "convoys": []
 }
