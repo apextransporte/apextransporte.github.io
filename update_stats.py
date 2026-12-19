@@ -1053,16 +1053,45 @@ def auto_net_worth(net_worth, name):
     return None
 
 
-def lookup_net_worth(net_worth, name, author, manual):
+def alias_key(net_worth, author, aliases):
+    """The net_worth key saved for this Discord ID, so a renamed driver keeps the value."""
+    wanted = (aliases or {}).get(str(author))
+    if not wanted:
+        return None
+    for key in net_worth:
+        if norm(key) == norm(wanted) or key == wanted:
+            return key
+    return None
+
+
+def learn_alias(net_worth, name, author, aliases):
+    """Remembers which net_worth key belongs to a Discord ID the first time the name matches.
+    After a rename the ID still finds the value. Returns True when the alias file changed."""
+    target = norm(name)
+    wanted = clean_name(name)
+    for key in net_worth:
+        if norm(key) == target or (wanted and clean_name(key) == wanted):
+            if aliases.get(str(author)) != key:
+                aliases[str(author)] = key
+                return True
+            return False
+    return False
+
+
+def lookup_net_worth(net_worth, name, author, manual, aliases=None):
     """Order: the automatic value of a ruled driver, then a value typed in net_worth_manual.json
-    (by Discord ID or name), then the saved base values by exact name, then by cleaned name.
-    A driver is never left blank only because of a tag."""
+    (by Discord ID or name), then the key saved for the Discord ID in net_worth_aliases.json,
+    then the saved base values by exact name, then by cleaned name.
+    A driver is never left blank only because of a tag or a new Discord name."""
     auto = auto_net_worth(net_worth, name)
     if auto:
         return auto
     for key in (str(author), name):
         if key in manual:
             return manual[key]
+    by_id = alias_key(net_worth, author, aliases)
+    if by_id is not None and net_worth.get(by_id):
+        return net_worth[by_id]
     value = find_net_worth(net_worth, name)
     if value:
         return value
@@ -1617,6 +1646,10 @@ def main():
     data = load_json("data.json", {})
     for key in ["networth", "drivers", "hours", "distance", "runs", "income", "latest_job"]:
         data.setdefault(key, "")
+    previous_networth = data.get("networth", "")   # kept for the safety check on the new total
+    net_worth_aliases = load_json("net_worth_aliases.json", {})
+    if not isinstance(net_worth_aliases, dict):
+        net_worth_aliases = {}
 
     total_km = sum(j["km"] for j in jobs)
     total_km += sum(distance_extra(n) for n in {j["author"]: j["name"] for j in jobs}.values())
@@ -1694,7 +1727,7 @@ def main():
                 "fuel": ("~" if m["fuel_est"] else "") + "{:,} l".format(m["fuel"]) if m["read"] else "",
                 "damage": "\u20ac{:,}".format(m["damage"]) if m["pen_read"] else "",
                 "time_penalty": "\u20ac{:,}".format(m["time_penalty"]) if m["pen_read"] else "",
-                "networth": full_money(lookup_net_worth(net_worth, m["name"], m["author"], manual_net_worth)),
+                "networth": full_money(lookup_net_worth(net_worth, m["name"], m["author"], manual_net_worth, net_worth_aliases)),
                 "last_km": "{} km".format(last["km"]),
                 "last_time": fmt_time(last["minutes"]),
                 "last_income": "\u20ac{:,}".format(last["income"]),
@@ -1709,7 +1742,28 @@ def main():
         )
     data["members"] = table
     # Total net worth is the sum of the listed members, so it matches the bot /stats card
-    data["networth"] = full_money(sum(int(re.sub(r"\D", "", t["networth"]) or 0) for t in table))
+    total_value = sum(int(re.sub(r"\D", "", t["networth"]) or 0) for t in table)
+    # SAFETY: a sudden drop of more than half means rows lost their value, not that the company lost money.
+    # The last good total stays on the site and the warning shows in the Actions log and in data.json.
+    old_value = int(re.sub(r"\D", "", str(previous_networth)) or 0)
+    data.pop("networth_warning", None)
+    if old_value > 0 and total_value < old_value * 0.5:
+        print("WARNING: net worth fell from", old_value, "to", total_value, "- keeping the old total")
+        data["networth"] = previous_networth
+        data["networth_value"] = old_value
+        data["networth_warning"] = "total fell from {:,} to {:,}, old total kept".format(old_value, total_value)
+    else:
+        data["networth"] = full_money(total_value)
+        data["networth_value"] = total_value   # clean number for the website, no text to parse
+    # Learn which key belongs to each Discord ID, so a renamed driver never loses the value
+    alias_changed = False
+    for m in members.values():
+        if learn_alias(net_worth, m["name"], m["author"], net_worth_aliases):
+            alias_changed = True
+    if alias_changed:
+        with open("net_worth_aliases.json", "w", encoding="utf-8") as f:
+            json.dump(net_worth_aliases, f, ensure_ascii=False, indent=1)
+        print("net_worth_aliases.json updated")
     data["rankings"] = build_rankings(jobs, table)
     data["daily"] = build_daily(jobs)
     # Stable Discord IDs. The bot and the website match drivers by ID, so a new name or emoji never loses the data.
@@ -1721,7 +1775,7 @@ def main():
         for row in day_rows:
             row["id"] = ids.get(row["name"], "")
     for m in members.values():
-        if not lookup_net_worth(net_worth, m["name"], m["author"], manual_net_worth):
+        if not lookup_net_worth(net_worth, m["name"], m["author"], manual_net_worth, net_worth_aliases):
             print("No net worth for:", m["name"], "Discord ID:", m["author"],
                   "-> add it to net_worth_manual.json")
 
