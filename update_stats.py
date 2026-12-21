@@ -1117,6 +1117,18 @@ def lookup_net_worth(net_worth, name, author, manual, aliases=None):
 LEVEL_RETRIES = 6  # a job saved with no level is read again, up to this many tries in total
 
 
+LEVEL_WAIT_MINUTES = 10  # after this, a card goes out without a level so the driver gets paid
+
+
+def still_waiting_for_level(j):
+    """True while a new job with no readable level is still inside the waiting time."""
+    try:
+        age = datetime.now(TURKEY) - datetime.fromisoformat(j["ts"])
+        return age.total_seconds() < LEVEL_WAIT_MINUTES * 60
+    except Exception:
+        return False
+
+
 def has_real_level(j):
     """True when the level came from the screenshot and not from an estimate."""
     return bool(j.get("level_now")) and not j.get("level_est")
@@ -1363,7 +1375,7 @@ def post_new_jobs(jobs, plan, messages):
             held.append({"id": j["id"], "driver": j["name"], "km": j.get("km"), "income": j.get("income")})
             continue
         # FIX: a level copied from an older job is a guess, so the card waits until the screenshot is read again
-        if j.get("level_est") and j.get("level_tries", 0) < LEVEL_RETRIES:
+        if j.get("level_est") and j.get("level_tries", 0) < LEVEL_RETRIES and still_waiting_for_level(j):
             skipped["waiting for level"] += 1
             continue
         card = {
@@ -1373,7 +1385,7 @@ def post_new_jobs(jobs, plan, messages):
             "distance": j["km"],
             "time": "{}h {}m".format(j["minutes"] // 60, j["minutes"] % 60),
             "income": j["income"],
-            "level": j.get("level_now", "-"),
+            "level": "-" if j.get("level_est") else j.get("level_now", "-"),
             "dmg": j.get("damage", 0),
             "tmp": j.get("time_penalty", 0),
             "xp": j.get("xp"),
