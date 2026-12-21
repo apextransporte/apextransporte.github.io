@@ -1,11 +1,18 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-21T16:27:23.708000+00:00",
- "newest_saved_job": "2026-12-21T16:27:23.708000+00:00",
+ "newest_message": "2026-12-21T16:30:49.257000+00:00",
+ "newest_saved_job": "2026-12-21T16:30:49.257000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-21T16:30:49.257000+00:00",
+   "status": "saved",
+   "file": "XRecorder_20261221_02.png",
+   "w": 2220,
+   "h": 1080
+  },
   {
    "posted": "2026-12-21T16:27:23.708000+00:00",
    "status": "saved",
@@ -54,13 +61,6 @@
    "file": "IMG_5310.png",
    "w": 2622,
    "h": 1206
-  },
-  {
-   "posted": "2026-12-20T18:01:29.725000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261220-225518.jpg",
-   "w": 2436,
-   "h": 1080
   }
  ]
 }
