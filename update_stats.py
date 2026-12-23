@@ -53,6 +53,7 @@ LEVEL_SHIFT = 12  # the last two readings of a driver that agree within this man
 LEVEL_SLANT = 0.3  # how far the italic level digits lean
 LEVEL_JUMP = 40   # a level this far from the driver's other levels is a misread
 MAX_READS = 3     # FIX: a saved job is read again at most this many times, so old jobs never block new ones
+READER = 2   # FIX: flagged jobs saved by the old reader are read again once
 OCR_WORKERS = 4   # FAST: the fields of one screenshot are read side by side
 MAX_FAILS = 2     # FIX: an image that fails this many times is skipped until SCHEMA or FAIL_VERSION changes
 FAIL_VERSION = 2  # FIX: raised when the reader is fixed, so images that failed with the old reader are tried again once
@@ -305,9 +306,9 @@ DIGITISH = "0-9Ss$OoBZzlI|!g"
 
 def parse_km(text):
     """Reads 516 Km. Tesseract often reads the 5 as S or $, so those letters count as digits before the K."""
-    m = re.search(r"([" + DIGITISH + r"]+)\s*[kK]", text)
-    if m:
-        return to_int(m.group(1).translate(LOOKALIKE))
+    m = re.search(r"([" + DIGITISH + r"it]+)\s*[kKhH][mMnN]", text)
+    if m:   # FIX: the 1 is often read as i or t, so "Si4km" is 514, never 4
+        return to_int(m.group(1).translate(LOOKALIKE).replace("i", "1").replace("t", "1"))
     return to_int(text)
 
 
@@ -330,15 +331,16 @@ def parse_time(text):
         rest = t[h + 1:]
     # FIX: the minutes digits are often read as letters, so 0m comes out as Om. LOOKALIKE turns O into 0, l into 1 and S into 5.
     rest = rest.translate(LOOKALIKE).translate(str.maketrans("itT", "111"))   # FIX: heavy JPEG compression reads 11 as tt
-    mins = re.search(r"(\d{1,2})\s*m", rest.lower())
-    if not mins:
+    # FIX: the whole minutes part must be readable, so "fom" is rejected and never becomes 0m
+    mins = re.match(r"[\s:.,]*(\d{1,2})\s*m", rest.lower()) if h_pos else re.search(r"(\d{1,2})\s*m", rest.lower())
+    if not mins or int(mins.group(1)) > 59 and h_pos:
         return None
     return (hours or 0) * 60 + int(mins.group(1))
 
 
 def parse_fuel(text):
     # The unit letter l is often read as 1, I, ! or |. Remove it before counting digits.
-    t = text.strip()
+    t = re.sub(r"[S$](?=\d)", "5", text.strip())   # FIX: "S03l" is 503 litres
     dec = re.search(r"(\d+)[.,](\d{1,2})(?!\d)", t)
     if dec:  # a fraction of a litre, keep the whole litres only
         return int(dec.group(1))
@@ -353,6 +355,7 @@ def parse_fuel(text):
 def parse_money(text):
     """FIX: reads 6,113 or 6.113 or 6 113 as 6113. Every comma, dot and space inside the number is removed.
     Lookalike letters count as digits, and the longest digit group wins, so a split number is never cut."""
+    text = re.sub(r"(?<=\u20ac)\s*a(?=[\d" + "OoSl" + r"])", "8", text)   # FIX: "\u20aca091" is 8091
     m = re.search(r"\u20ac\s*([" + DIGITISH + r"][" + DIGITISH + r",.\s]*)", text)
     body = (m.group(1) if m else text).translate(LOOKALIKE)
     groups = re.findall(r"\d[\d,.\s]*", body)
@@ -365,6 +368,16 @@ def parse_money(text):
 def income_fits(value, km):
     """FIX: a real job pays 4 to 120 euro per km. Anything outside is a misread, never a real income."""
     return bool(value) and bool(km) and 4 <= value / km <= 120
+
+
+def income_doubt(mn, box, km, value):
+    """True when other readings show a different believable income. The font makes 8 look like 4."""
+    crop = inner(mn, box)
+    for scale, mode in VARIANTS:
+        other = parse_money(pytesseract.image_to_string(prep(crop, scale, mode), config="--psm 7").strip())
+        if other != value and income_fits(other, km):
+            return True
+    return False
 
 
 def read_income(mn, box, km):
@@ -555,6 +568,18 @@ def fix_income(income, km):
     return min(options)[2] if options else income
 
 
+def apply_fix(job):
+    """Staff corrections. job_fixes.json maps "km|minutes" or a job id to the right values."""
+    fixes = {"514|616": {"income": 8091}}
+    fixes.update(load_json("job_fixes.json", {}))
+    fix = fixes.get(job.get("id")) or fixes.get("{}|{}".format(job["km"], job["minutes"]))
+    if fix:
+        job.update(fix)
+        job.pop("income_raw", None)
+        job.pop("doubt", None)
+        job.pop("check", None)
+
+
 def sanitize(job):
     """Run on every saved job, so older bad reads are cleaned too. Safe to run many times."""
     raw = job.get("km_raw", job["km"])
@@ -647,6 +672,8 @@ def parse_job(image_bytes):
         f_lvl = pool.submit(read_level, gray, layout)
         job["income"] = f_inc.result()
         print("OCR income:", job["income"])
+        if job["income"] and income_doubt(mn, b["income"], fix_km(km, minutes)[0], job["income"]):
+            job["doubt"] = True
         job["fuel"] = f_fuel.result()
         job["damage"] = f_dmg.result()
         job["time_penalty"] = f_tp.result()
@@ -655,6 +682,7 @@ def parse_job(image_bytes):
         job["level"] = "{} to {}".format(level[0], level[1])
         job["level_now"] = level[0]   # the left number on the bar is the driver level
     sanitize(job)
+    apply_fix(job)
     return job
 
 
@@ -1370,7 +1398,7 @@ def post_new_jobs(jobs, plan, messages):
             skipped["run limit"] += 1
             continue
         # FIX: a card with an income outside the believable range is never posted, it waits for a better read
-        if not income_fits(j.get("income", 0), j.get("km", 0)):
+        if j.get("check") or j.get("doubt") or not income_fits(j.get("income", 0), j.get("km", 0)):
             skipped["held, income not trusted"] += 1
             held.append({"id": j["id"], "driver": j["name"], "km": j.get("km"), "income": j.get("income")})
             continue
@@ -1549,7 +1577,7 @@ def main():
     index = {j["id"]: i for i, j in enumerate(jobs)}
     # A job with no fuel value is read again on the next runs, up to 3 tries in total
     # FIX: MAX_READS caps every job, so a job whose level is dropped again and again no longer loops forever
-    current = {j["id"] for j in jobs if j.get("v") == SCHEMA and (
+    current = {j["id"] for j in jobs if j.get("v") == SCHEMA and not (j.get("check") and j.get("rv") != READER) and (
         j.get("reads", 0) >= MAX_READS or (
             ("fuel" in j or j.get("fuel_tries", 0) >= 3)
             and (has_real_level(j) or j.get("level_tries", 0) >= LEVEL_RETRIES)
@@ -1614,6 +1642,7 @@ def main():
             before = jobs[index[job_id]] if job_id in index else {}
             job["id"] = job_id
             job["v"] = SCHEMA
+            job["rv"] = READER
             job["reads"] = before.get("reads", 0) + 1
             if "fuel" not in job:
                 job["fuel_tries"] = before.get("fuel_tries", 0) + 1
