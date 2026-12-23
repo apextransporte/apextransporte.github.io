@@ -1,6 +1,6 @@
 {
-  "member_count": 52,
-  "visitor_count": 37,
+  "member_count": 51,
+  "visitor_count": 38,
   "members": [
     {
       "id": "883723046320484362",
@@ -444,15 +444,6 @@
       "joined": "2026-10-24T07:24:13.354000+00:00"
     },
     {
-      "id": "1457326519339974760",
-      "name": "SIMAMNKELE@Apex",
-      "username": "simamnkele0950",
-      "global_name": "SIMAMNKELE@APEX",
-      "nick": "SIMAMNKELE@Apex",
-      "avatar": "https://cdn.discordapp.com/avatars/1457326519339974760/2ddbb8c642aa92cb1dae00dd69e8394f.png?size=128",
-      "joined": "2026-01-04T11:23:52.072000+00:00"
-    },
-    {
       "id": "1434930357828063434",
       "name": "Star trek",
       "username": "startrek0202",
@@ -660,6 +651,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1563249098700886120/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
       "joined": "2026-11-15T17:01:38.125000+00:00"
+    },
+    {
+      "id": "1585391826263744574",
+      "name": "lil_lincoln",
+      "username": "lil_lincoln",
+      "global_name": null,
+      "nick": null,
+      "avatar": null,
+      "joined": "2026-12-23T20:24:51.797000+00:00"
     },
     {
       "id": "1488739528490618971",
