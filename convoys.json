@@ -1,3 +1,18 @@
 {
-  "convoys": []
+  "convoys": [
+    {
+      "title": "APEX VTC | Christmas Special Convoy 🎄🚛",
+      "start": 1798135200,
+      "route": "Nancy → Frankfurt → Nuremberg → Prague → Linz → Zurich → Nancy",
+      "truck": "Ivora",
+      "trailer": "Closed Box",
+      "room": "mrxdking",
+      "notes": "Follow the leader, maintain one-lane formation, keep a safe distance and no overtaking. Drive safely and enjoy the Christmas convoy!",
+      "host": "Apex | mrx",
+      "slots": 20,
+      "drivers": [
+        "Apex | mrx"
+      ]
+    }
+  ]
 }
