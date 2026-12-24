@@ -1,6 +1,6 @@
 {
-  "member_count": 51,
-  "visitor_count": 42,
+  "member_count": 52,
+  "visitor_count": 41,
   "members": [
     {
       "id": "883723046320484362",
@@ -307,6 +307,15 @@
       "nick": "Apex | Robert Amon",
       "avatar": "https://cdn.discordapp.com/avatars/712412831773098004/aaa5642c4119dd3b5d61152bb2604b9c.png?size=128",
       "joined": "2026-10-24T18:45:28.498000+00:00"
+    },
+    {
+      "id": "890849381950038088",
+      "name": "Apex | Røŋıŋ_ ⁰⁰⁰8",
+      "username": "ronin_0008",
+      "global_name": "Røŋıŋ_ ⁰⁰⁰8",
+      "nick": "Apex | Røŋıŋ_ ⁰⁰⁰8",
+      "avatar": "https://cdn.discordapp.com/avatars/890849381950038088/689e01390ff98a8753b3033fb5bb54b3.png?size=128",
+      "joined": "2026-12-24T12:00:55.061000+00:00"
     },
     {
       "id": "1389924692722454608",
@@ -750,15 +759,6 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1447905548665229384/0c3a1592140ff394f34ce9a820b49f90.png?size=128",
       "joined": "2026-12-24T14:30:49.481000+00:00"
-    },
-    {
-      "id": "890849381950038088",
-      "name": "Røŋıŋ_ ⁰⁰⁰8",
-      "username": "ronin_0008",
-      "global_name": "Røŋıŋ_ ⁰⁰⁰8",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/890849381950038088/689e01390ff98a8753b3033fb5bb54b3.png?size=128",
-      "joined": "2026-12-24T12:00:55.061000+00:00"
     },
     {
       "id": "1109248205604012052",
