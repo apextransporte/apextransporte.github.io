@@ -1,6 +1,6 @@
 {
   "member_count": 51,
-  "visitor_count": 38,
+  "visitor_count": 40,
   "members": [
     {
       "id": "883723046320484362",
@@ -536,6 +536,15 @@
       "joined": "2026-10-24T13:15:28.579000+00:00"
     },
     {
+      "id": "1585619113773109288",
+      "name": "bombele247",
+      "username": "bombele247",
+      "global_name": null,
+      "nick": null,
+      "avatar": null,
+      "joined": "2026-12-24T11:27:43.830000+00:00"
+    },
+    {
       "id": "1396074250577772625",
       "name": "BT MAX",
       "username": "gamingmax2025",
@@ -672,8 +681,8 @@
     },
     {
       "id": "1582987470784692359",
-      "name": "llillianevans51.65",
-      "username": "llillianevans51.65",
+      "name": "llillianevans51.65_21729",
+      "username": "llillianevans51.65_21729",
       "global_name": null,
       "nick": null,
       "avatar": null,
@@ -723,6 +732,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1352883319934550032/cd35d685583c7fb3f7e487b58b94436d.png?size=128",
       "joined": "2026-07-16T12:29:25.118000+00:00"
+    },
+    {
+      "id": "890849381950038088",
+      "name": "Røŋıŋ_ ⁰⁰⁰8",
+      "username": "ronin_0008",
+      "global_name": "Røŋıŋ_ ⁰⁰⁰8",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/890849381950038088/689e01390ff98a8753b3033fb5bb54b3.png?size=128",
+      "joined": "2026-12-24T12:00:55.061000+00:00"
     },
     {
       "id": "1109248205604012052",
@@ -802,7 +820,7 @@
       "username": "zov_sso777_05675",
       "global_name": "𝒁𝑶𝑽_𝐒𝐒𝐎777🏹⚡⚡",
       "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1551897181819240450/83fdff94165f1064922e5de9da5c4aee.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1551897181819240450/0c78c7f5998793964291dfbc8cce1244.png?size=128",
       "joined": "2026-11-29T10:13:11.408000+00:00"
     }
   ]
