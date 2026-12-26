@@ -1,6 +1,6 @@
 {
-  "member_count": 52,
-  "visitor_count": 40,
+  "member_count": 51,
+  "visitor_count": 42,
   "members": [
     {
       "id": "883723046320484362",
@@ -309,15 +309,6 @@
       "joined": "2026-10-24T18:45:28.498000+00:00"
     },
     {
-      "id": "890849381950038088",
-      "name": "Apex | Røŋıŋ_ ⁰⁰⁰8",
-      "username": "ronin_0008",
-      "global_name": "Røŋıŋ_ ⁰⁰⁰8",
-      "nick": "Apex | Røŋıŋ_ ⁰⁰⁰8",
-      "avatar": "https://cdn.discordapp.com/avatars/890849381950038088/689e01390ff98a8753b3033fb5bb54b3.png?size=128",
-      "joined": "2026-12-24T12:00:55.061000+00:00"
-    },
-    {
       "id": "1389924692722454608",
       "name": "Apex | Shaggy",
       "username": "shaggy013665",
@@ -426,15 +417,6 @@
       "joined": "2026-09-08T15:58:22.398000+00:00"
     },
     {
-      "id": "1549808661566718066",
-      "name": "Apex乛Baku★",
-      "username": "baku00403",
-      "global_name": "Apex乛Baku★",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1549808661566718066/c7fd1575a86bc1e52dd27efa2c1177b1.png?size=128",
-      "joined": "2026-11-05T04:25:49.599000+00:00"
-    },
-    {
       "id": "1249663946709794967",
       "name": "Goku black 🩹♥",
       "username": "lamperouge_11",
@@ -460,6 +442,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1434930357828063434/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
       "joined": "2026-01-05T01:29:13.107000+00:00"
+    },
+    {
+      "id": "1549808661566718066",
+      "name": "VivOne.exe",
+      "username": "vivon3_",
+      "global_name": "VivOne.exe",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1549808661566718066/c7fd1575a86bc1e52dd27efa2c1177b1.png?size=128",
+      "joined": "2026-11-05T04:25:49.599000+00:00"
     },
     {
       "id": "1561324000309682359",
@@ -689,6 +680,15 @@
       "joined": "2026-12-17T05:12:22.814000+00:00"
     },
     {
+      "id": "684785952153010201",
+      "name": "manishsinha401",
+      "username": "manishsinha401",
+      "global_name": "manishsinha401",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/684785952153010201/52bce7298b2c87a748718753c03f5989.png?size=128",
+      "joined": "2026-12-26T09:56:41.744000+00:00"
+    },
+    {
       "id": "1464657842383360284",
       "name": "Mikado",
       "username": "bestqueengg_03284",
@@ -831,6 +831,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1551897181819240450/0c78c7f5998793964291dfbc8cce1244.png?size=128",
       "joined": "2026-11-29T10:13:11.408000+00:00"
+    },
+    {
+      "id": "1339136985910214676",
+      "name": "🇿🇼🇿🇦Ryan_Cocks🇿🇦🇿🇼",
+      "username": "the_v3teran",
+      "global_name": "🇿🇼🇿🇦Ryan_Cocks🇿🇦🇿🇼",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1339136985910214676/63423a42075ccbbcca5a0c4c2e560b4b.png?size=128",
+      "joined": "2026-12-26T04:26:07.040000+00:00"
     }
   ]
 }
