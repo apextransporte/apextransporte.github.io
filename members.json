@@ -1,6 +1,6 @@
 {
-  "member_count": 51,
-  "visitor_count": 42,
+  "member_count": 52,
+  "visitor_count": 41,
   "members": [
     {
       "id": "883723046320484362",
@@ -246,6 +246,15 @@
       "joined": "2026-05-06T13:13:18.010000+00:00"
     },
     {
+      "id": "684785952153010201",
+      "name": "Apex | manishsinha401",
+      "username": "manishsinha401",
+      "global_name": "manishsinha401",
+      "nick": "Apex | manishsinha401",
+      "avatar": "https://cdn.discordapp.com/avatars/684785952153010201/52bce7298b2c87a748718753c03f5989.png?size=128",
+      "joined": "2026-12-26T09:56:41.744000+00:00"
+    },
+    {
       "id": "1032368474934235168",
       "name": "APEX | McMuffin",
       "username": "mc_breedable",
@@ -305,7 +314,7 @@
       "username": "robertamon666",
       "global_name": "Robert Amon",
       "nick": "Apex | Robert Amon",
-      "avatar": "https://cdn.discordapp.com/avatars/712412831773098004/aaa5642c4119dd3b5d61152bb2604b9c.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/712412831773098004/271bfd6f259d35574835d0e65332fea9.png?size=128",
       "joined": "2026-10-24T18:45:28.498000+00:00"
     },
     {
@@ -445,11 +454,11 @@
     },
     {
       "id": "1549808661566718066",
-      "name": "VivOne.exe",
+      "name": "VivOne",
       "username": "vivon3_",
-      "global_name": "VivOne.exe",
+      "global_name": "VivOne",
       "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1549808661566718066/c7fd1575a86bc1e52dd27efa2c1177b1.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1549808661566718066/6230b8a2049962f867e827bf24abc35e.png?size=128",
       "joined": "2026-11-05T04:25:49.599000+00:00"
     },
     {
@@ -678,15 +687,6 @@
       "nick": null,
       "avatar": null,
       "joined": "2026-12-17T05:12:22.814000+00:00"
-    },
-    {
-      "id": "684785952153010201",
-      "name": "manishsinha401",
-      "username": "manishsinha401",
-      "global_name": "manishsinha401",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/684785952153010201/52bce7298b2c87a748718753c03f5989.png?size=128",
-      "joined": "2026-12-26T09:56:41.744000+00:00"
     },
     {
       "id": "1464657842383360284",
