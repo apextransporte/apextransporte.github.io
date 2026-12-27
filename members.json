@@ -1,6 +1,6 @@
 {
   "member_count": 52,
-  "visitor_count": 41,
+  "visitor_count": 42,
   "members": [
     {
       "id": "883723046320484362",
@@ -606,6 +606,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1457546936063361097/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
       "joined": "2026-01-05T02:06:00.348000+00:00"
+    },
+    {
+      "id": "1569775511574679680",
+      "name": "Donzyvbz",
+      "username": "donzyvbz",
+      "global_name": "Donzyvbz",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1569775511574679680/5445ffd7ffb201a98393cbdf684ea4b1.png?size=128",
+      "joined": "2026-12-27T13:55:27.400000+00:00"
     },
     {
       "id": "1574628818558390282",
