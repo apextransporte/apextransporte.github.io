@@ -453,15 +453,6 @@
       "joined": "2026-01-05T01:29:13.107000+00:00"
     },
     {
-      "id": "1549808661566718066",
-      "name": "VivOne",
-      "username": "vivon3_",
-      "global_name": "VivOne",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1549808661566718066/6230b8a2049962f867e827bf24abc35e.png?size=128",
-      "joined": "2026-11-05T04:25:49.599000+00:00"
-    },
-    {
       "id": "1561324000309682359",
       "name": "𝐀𝐏𝐄𝐗<>𝐀𝐍𝐀𝐒",
       "username": "anas_6.1",
@@ -469,6 +460,15 @@
       "nick": "𝐀𝐏𝐄𝐗<>𝐀𝐍𝐀𝐒",
       "avatar": "https://cdn.discordapp.com/avatars/1561324000309682359/4234065c4776931d8d01a28681779b74.png?size=128",
       "joined": "2026-10-19T16:49:38.152000+00:00"
+    },
+    {
+      "id": "1549808661566718066",
+      "name": "𝐁𝐀𝐊𝐔",
+      "username": "vivon3_",
+      "global_name": "𝐁𝐀𝐊𝐔",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1549808661566718066/6230b8a2049962f867e827bf24abc35e.png?size=128",
+      "joined": "2026-11-05T04:25:49.599000+00:00"
     }
   ],
   "visitors": [
