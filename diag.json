@@ -1,15 +1,15 @@
 {
- "messages_loaded": 100,
- "newest_message": "2026-12-28T19:13:29.762000+00:00",
- "newest_saved_job": "2026-12-28T19:13:29.762000+00:00",
+ "messages_loaded": 200,
+ "newest_message": "2026-12-28T22:33:01.936000+00:00",
+ "newest_saved_job": "2026-12-28T22:33:01.936000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
   {
-   "posted": "2026-12-28T19:13:29.762000+00:00",
+   "posted": "2026-12-28T22:33:01.936000+00:00",
    "status": "saved",
-   "file": "Screenshot_20261228_204859_Truckers_of_Europe_3.jpg",
+   "file": "XRecorder_20261228_02.jpg",
    "w": 1600,
    "h": 720
   },
