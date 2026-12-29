@@ -1,6 +1,6 @@
 {
   "member_count": 53,
-  "visitor_count": 41,
+  "visitor_count": 42,
   "members": [
     {
       "id": "883723046320484362",
@@ -849,6 +849,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1551897181819240450/85a96799074b09b1cfaaaef740c9db54.png?size=128",
       "joined": "2026-11-29T10:13:11.408000+00:00"
+    },
+    {
+      "id": "1163860694790308021",
+      "name": "𝒥ℴ𝒽𝓃",
+      "username": "john_060193",
+      "global_name": "𝒥ℴ𝒽𝓃",
+      "nick": null,
+      "avatar": "https://cdn.discordapp.com/avatars/1163860694790308021/a_49f1713e03f2ef635e1cdc3c93deb042.png?size=128",
+      "joined": "2026-12-29T18:15:03.547000+00:00"
     }
   ]
 }
