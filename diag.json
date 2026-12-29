@@ -1,11 +1,25 @@
 {
  "messages_loaded": 200,
- "newest_message": "2026-12-29T18:51:38.920000+00:00",
- "newest_saved_job": "2026-12-29T18:51:38.920000+00:00",
+ "newest_message": "2026-12-29T19:52:27.962000+00:00",
+ "newest_saved_job": "2026-12-29T19:52:27.962000+00:00",
  "time_limit_hit": false,
  "images_waiting": 0,
  "images_failed": 16,
  "newest_images": [
+  {
+   "posted": "2026-12-29T19:52:27.962000+00:00",
+   "status": "saved",
+   "file": "Truckers_of_Europe_3_2026-12-29-22-36-05.jpg",
+   "w": 1600,
+   "h": 720
+  },
+  {
+   "posted": "2026-12-29T19:52:25.876000+00:00",
+   "status": "saved",
+   "file": "Truckers_of_Europe_3_2026-12-29-22-18-26.jpg",
+   "w": 1600,
+   "h": 720
+  },
   {
    "posted": "2026-12-29T18:51:38.920000+00:00",
    "status": "saved",
@@ -45,20 +59,6 @@
    "posted": "2026-12-28T19:13:14.856000+00:00",
    "status": "saved",
    "file": "Screenshot_20261228_211023_Truckers_of_Europe_3.jpg",
-   "w": 1600,
-   "h": 720
-  },
-  {
-   "posted": "2026-12-28T18:02:22.927000+00:00",
-   "status": "saved",
-   "file": "XRecorder_20261228_01.jpg",
-   "w": 2220,
-   "h": 1080
-  },
-  {
-   "posted": "2026-12-28T17:19:29.625000+00:00",
-   "status": "saved",
-   "file": "Screenshot_20261228_150050_Truckers_of_Europe_3.jpg",
    "w": 1600,
    "h": 720
   }
