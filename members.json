@@ -1,6 +1,6 @@
 {
-  "member_count": 53,
-  "visitor_count": 42,
+  "member_count": 54,
+  "visitor_count": 41,
   "members": [
     {
       "id": "883723046320484362",
@@ -280,6 +280,15 @@
       "nick": null,
       "avatar": "https://cdn.discordapp.com/avatars/1187411222153396347/f7f2e9361e8a54ce6e72580ac7b967af.png?size=128",
       "joined": "2026-01-04T17:21:43.197000+00:00"
+    },
+    {
+      "id": "1585599571289968812",
+      "name": "Apex | MK Trucking SA",
+      "username": "mktruckingsa",
+      "global_name": "MK Trucking SA",
+      "nick": "Apex | MK Trucking SA",
+      "avatar": "https://cdn.discordapp.com/avatars/1585599571289968812/e17466a011fd8172d99d1e4f831a8bad.png?size=128",
+      "joined": "2026-12-24T14:39:10.460000+00:00"
     },
     {
       "id": "1303722675830521991",
@@ -714,15 +723,6 @@
       "nick": "Mikado",
       "avatar": "https://cdn.discordapp.com/avatars/1464657842383360284/9feacdb7f9e2e956a4c463cf5b4f6611.png?size=128",
       "joined": "2026-12-17T16:35:54.703000+00:00"
-    },
-    {
-      "id": "1585599571289968812",
-      "name": "MK Trucking SA",
-      "username": "mktruckingsa",
-      "global_name": "MK Trucking SA",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1585599571289968812/e17466a011fd8172d99d1e4f831a8bad.png?size=128",
-      "joined": "2026-12-24T14:39:10.460000+00:00"
     },
     {
       "id": "1476501361439801394",
