@@ -1,9 +1,9 @@
 {
- "messages_loaded": 200,
+ "messages_loaded": 1500,
  "newest_message": "2026-12-31T02:15:36.678000+00:00",
  "newest_saved_job": "2026-12-31T02:15:36.678000+00:00",
- "time_limit_hit": false,
- "images_waiting": 0,
+ "time_limit_hit": true,
+ "images_waiting": 922,
  "images_failed": 17,
  "newest_images": [
   {
