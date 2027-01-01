@@ -14,13 +14,6 @@
    "tags": [
     "Upper management"
    ]
-  },
-  {
-   "name": "Apex | keem",
-   "main": "Manager",
-   "tags": [
-    "Upper management"
-   ]
   }
  ],
  "team": [
@@ -31,6 +24,11 @@
   },
   {
    "name": "Apex | GENERAL",
+   "main": "Moderator",
+   "tags": []
+  },
+  {
+   "name": "Apex | Kwame",
    "main": "Moderator",
    "tags": []
   },
@@ -72,5 +70,5 @@
    "tags": []
   }
  ],
- "updated": "2026-12-31T07:21:27+00:00"
+ "updated": "2027-01-01T00:53:17+00:00"
 }
