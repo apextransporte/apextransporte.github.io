@@ -1,11 +1,18 @@
 {
- "messages_loaded": 1500,
- "newest_message": "2027-01-01T13:00:07.716000+00:00",
- "newest_saved_job": "2027-01-01T13:00:07.716000+00:00",
- "time_limit_hit": true,
- "images_waiting": 881,
+ "messages_loaded": 200,
+ "newest_message": "2027-01-01T23:36:25.212000+00:00",
+ "newest_saved_job": "2027-01-01T23:36:25.212000+00:00",
+ "time_limit_hit": false,
+ "images_waiting": 0,
  "images_failed": 17,
  "newest_images": [
+  {
+   "posted": "2027-01-01T23:36:25.212000+00:00",
+   "status": "saved",
+   "file": "XRecorder_20270102_02.jpg",
+   "w": 1600,
+   "h": 720
+  },
   {
    "posted": "2027-01-01T13:00:07.716000+00:00",
    "status": "saved",
@@ -52,13 +59,6 @@
    "posted": "2026-12-31T17:49:16.029000+00:00",
    "status": "saved",
    "file": "IMG_5459.png",
-   "w": 2622,
-   "h": 1206
-  },
-  {
-   "posted": "2026-12-31T17:30:43.410000+00:00",
-   "status": "saved",
-   "file": "IMG_5458.png",
    "w": 2622,
    "h": 1206
   }
