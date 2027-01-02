@@ -1,6 +1,6 @@
 {
-  "member_count": 51,
-  "visitor_count": 41,
+  "member_count": 52,
+  "visitor_count": 40,
   "members": [
     {
       "id": "883723046320484362",
@@ -172,6 +172,15 @@
       "nick": "Apex | C J",
       "avatar": "https://cdn.discordapp.com/avatars/1570316945998217276/6ae3c25f20d0791346dbe15f63b9901a.png?size=128",
       "joined": "2026-12-13T13:05:24.110000+00:00"
+    },
+    {
+      "id": "1587324776761008168",
+      "name": "Apex | Celofrmda9🐉",
+      "username": "celofrmda9",
+      "global_name": "Celofrmda9🐉",
+      "nick": "Apex | Celofrmda9🐉",
+      "avatar": "https://cdn.discordapp.com/avatars/1587324776761008168/69cb6330fb131bc8d96db1dfa8545fd1.png?size=128",
+      "joined": "2027-01-01T12:43:01.520000+00:00"
     },
     {
       "id": "905504801897455686",
@@ -554,15 +563,6 @@
       "joined": "2026-08-31T09:48:31.176000+00:00"
     },
     {
-      "id": "1587324776761008168",
-      "name": "Celofrmda9🐉",
-      "username": "celofrmda9",
-      "global_name": "Celofrmda9🐉",
-      "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1587324776761008168/69cb6330fb131bc8d96db1dfa8545fd1.png?size=128",
-      "joined": "2027-01-01T12:43:01.520000+00:00"
-    },
-    {
       "id": "1000046575403417691",
       "name": "Clément",
       "username": "clem_94029",
@@ -730,7 +730,7 @@
       "username": "the_v3teran",
       "global_name": "Ryan_Cocks",
       "nick": null,
-      "avatar": "https://cdn.discordapp.com/avatars/1339136985910214676/d8aa99925fe7cc883805aa206e04c0f4.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1339136985910214676/e6c2077a3ad8ae7b31983b90e17c5b22.png?size=128",
       "joined": "2026-12-26T04:26:07.040000+00:00"
     },
     {
